@@ -4,6 +4,24 @@ A lightweight Python SDK for building and executing quantum circuits using cQASM
 
 ## Installation
 
+### Prerequisites
+- Python 3.7 or higher
+- Git
+
+### Setup Steps
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/AjaykrishnaA/Qraft.git
+cd Qraft
+```
+
+2. **Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+Alternatively, to install the required package directly:
 ```bash
 pip install qxelarator>=0.1.0
 ```
